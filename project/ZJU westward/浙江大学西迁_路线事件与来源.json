@@ -1,0 +1,1283 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "离乱中毕业",
+      "org": "中国科学家博物馆",
+      "date": "2017-04-28（网页所列）",
+      "url": "https://mmcs.cast.org.cn/kxjfc/kxjfc/yty/cj8080/art/2023/art_a82e4cc60d134e03bbe6bb92f1424f25.html"
+    },
+    {
+      "id": "S2",
+      "title": "为心仪的西迁故事雕塑方案点赞",
+      "org": "浙江大学",
+      "date": "2016-05-23",
+      "url": "https://www.zju.edu.cn/2016/0523/c33439a1519579/pagem.htm"
+    },
+    {
+      "id": "S3",
+      "title": "老书的故事（下）",
+      "org": "浙江大学",
+      "date": "2018-05-24",
+      "url": "https://www.zju.edu.cn/2018/0524/c33071a1512810/pagem.htm"
+    },
+    {
+      "id": "S4",
+      "title": "图书仪器运输近讯",
+      "org": "国立浙江大学校刊复刊 · 浙大档案馆报刊库",
+      "date": "1938-12-05",
+      "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=13454"
+    },
+    {
+      "id": "S5",
+      "title": "浙江大学西迁大事记",
+      "org": "湄潭县政府办 · 抗日战争纪念网转载",
+      "date": "2018-12-03",
+      "url": "https://m.krzzjn.com/show-945-87470.html"
+    },
+    {
+      "id": "S6",
+      "title": "龙泉分校办学七年的历程",
+      "org": "浙江大学",
+      "date": "2019-11-13",
+      "url": "https://www.zju.edu.cn/2019/1113/c42413a1776818/pagem.htm"
+    },
+    {
+      "id": "S7",
+      "title": "湄潭弦歌",
+      "org": "浙江大学报 · 第732期第四版",
+      "date": "网页未列明确发布日期",
+      "url": "https://www.zju.edu.cn/dsb_42605/listm.htm"
+    },
+    {
+      "id": "S8",
+      "title": "国立浙江大学沿革表（三十六年四月一日）",
+      "org": "浙江大学",
+      "date": "2016-06-13（1947年沿革表整理）",
+      "url": "https://www.zju.edu.cn/2016/0613/c33425a1519428/pagem.htm"
+    },
+    {
+      "id": "S9",
+      "title": "浙大西迁遵湄办学70周年纪念大会举行",
+      "org": "浙江大学",
+      "date": "2009-06-29",
+      "url": "https://www.zju.edu.cn/2009/0629/c32862a61670/pagem.htm"
+    },
+    {
+      "id": "S10",
+      "title": "西迁岁月 一路走来",
+      "org": "浙江大学 · 朱荫湄",
+      "date": "2016-12-02",
+      "url": "https://www.zju.edu.cn/2016/1202/c33355a1517446/pagem.htm"
+    },
+    {
+      "id": "S11",
+      "title": "女学生忆浙大西迁",
+      "org": "新华网 · 浙江在线报道",
+      "date": "2015-06-05",
+      "url": "https://www.xinhuanet.com/politics/2015-06/05/c_127882287.htm"
+    }
+  ],
+  "places": [
+    {
+      "id": "hangzhou",
+      "name": "杭州",
+      "now": "浙江杭州 · 大学路、华家池等原校址",
+      "xy": [
+        120.185,
+        30.255
+      ],
+      "type": "main",
+      "label": [
+        19,
+        -17
+      ],
+      "desc": "西迁前学校分布于杭州城内与华家池等地。地图点位为杭州原校址区域的约略定位。",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "tianmu",
+      "name": "西天目山",
+      "now": "浙江杭州临安 · 禅源寺",
+      "xy": [
+        119.436,
+        30.329
+      ],
+      "type": "branch",
+      "label": [
+        -60,
+        -38
+      ],
+      "desc": "1937年秋一年级新生疏散办学地，先于本部离杭。11月下旬逐步转往建德。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "jiande",
+      "name": "建德",
+      "now": "浙江建德 · 梅城",
+      "xy": [
+        119.5,
+        29.544
+      ],
+      "type": "main",
+      "label": [
+        18,
+        26
+      ],
+      "desc": "1937年11月全校分批迁入的临时办学地。此处用梅城定位，避免误落在今天建德市政府所在的新安江街道。",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "lanxi",
+      "name": "兰溪",
+      "xy": [
+        119.46,
+        29.208
+      ],
+      "type": "transit",
+      "label": [
+        -40,
+        -3
+      ],
+      "now": "浙江兰溪",
+      "desc": "1937年底赴赣途中水陆转运地点；各批次并非完全同路。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "jinhua",
+      "name": "金华",
+      "xy": [
+        119.65,
+        29.08
+      ],
+      "type": "transit",
+      "label": [
+        15,
+        15
+      ],
+      "now": "浙江金华",
+      "desc": "赴赣途中经过的地区。车辆与战事影响使个别批次折返改道。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "quzhou",
+      "name": "衢州",
+      "xy": [
+        118.87,
+        28.97
+      ],
+      "type": "transit",
+      "label": [
+        -44,
+        -15
+      ],
+      "now": "浙江衢州",
+      "desc": "赴赣交通节点，非本图所列长期驻校地。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "changshan",
+      "name": "常山",
+      "xy": [
+        118.51,
+        28.9
+      ],
+      "type": "transit",
+      "label": [
+        -40,
+        20
+      ],
+      "now": "浙江衢州常山",
+      "desc": "赴赣途中经过。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "yushan",
+      "name": "玉山",
+      "xy": [
+        118.24,
+        28.68
+      ],
+      "type": "transit",
+      "label": [
+        -35,
+        17
+      ],
+      "now": "江西上饶玉山",
+      "desc": "赴赣转运节点，史料记载师生经此向江西内地迁移。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "zhangshu",
+      "name": "樟树",
+      "xy": [
+        115.54,
+        28.06
+      ],
+      "type": "transit",
+      "label": [
+        10,
+        -14
+      ],
+      "now": "江西宜春樟树",
+      "desc": "赴吉安途中经停、转运地区。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "jian",
+      "name": "吉安",
+      "xy": [
+        115,
+        27.1
+      ],
+      "type": "main",
+      "label": [
+        19,
+        -8
+      ],
+      "now": "江西吉安 · 白鹭洲及当地学校等",
+      "desc": "1938年1月师生陆续抵达，继续教学并完成考试，继而南迁泰和。",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "taihe",
+      "name": "泰和",
+      "xy": [
+        114.87,
+        26.79
+      ],
+      "type": "main",
+      "label": [
+        21,
+        29
+      ],
+      "now": "江西吉安泰和 · 上田村一带",
+      "desc": "1938年春夏办学地。上田村的书院等房舍成为临时校舍；马一浮讲学，毕业典礼仍如期举行。定位为泰和上田区域近似点。",
+      "sources": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": "hengyang",
+      "name": "衡阳",
+      "xy": [
+        112.6,
+        26.9
+      ],
+      "type": "transit",
+      "label": [
+        0,
+        -16
+      ],
+      "now": "湖南衡阳",
+      "desc": "1938年部分师生西行迁桂的交通节点。连向宜山的折线仅示意方向，不代表精确公路或铁路。",
+      "sources": [
+        "S3"
+      ]
+    },
+    {
+      "id": "ganzhou",
+      "name": "赣州",
+      "xy": [
+        114.94,
+        25.83
+      ],
+      "type": "transit",
+      "label": [
+        15,
+        0
+      ],
+      "now": "江西赣州",
+      "desc": "1938年首批图书仪器南下转运所经地点。此线是运输批次记录，不能视为全校师生共同路线。",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "nanxiong",
+      "name": "南雄",
+      "xy": [
+        114.31,
+        25.12
+      ],
+      "type": "transit",
+      "label": [
+        15,
+        -4
+      ],
+      "now": "广东南雄",
+      "desc": "图书仪器经粤转桂路线的节点。",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "qujiang",
+      "name": "曲江",
+      "xy": [
+        113.6,
+        24.8
+      ],
+      "type": "transit",
+      "label": [
+        12,
+        16
+      ],
+      "now": "广东韶关 · 原曲江地区",
+      "desc": "使用当时史料所称“曲江”，定位到今韶关区域；不将其误解为其他省份的同名地点。",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "sanshui",
+      "name": "三水",
+      "xy": [
+        112.9,
+        23.16
+      ],
+      "type": "transit",
+      "label": [
+        16,
+        18
+      ],
+      "now": "广东佛山三水",
+      "desc": "图书仪器首批运输经停点。",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "wuzhou",
+      "name": "梧州",
+      "xy": [
+        111.29,
+        23.48
+      ],
+      "type": "transit",
+      "label": [
+        -18,
+        26
+      ],
+      "now": "广西梧州",
+      "desc": "粤桂水运通道上的图书仪器运输节点。",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "liuzhou",
+      "name": "柳州",
+      "xy": [
+        109.41,
+        24.32
+      ],
+      "type": "transit",
+      "label": [
+        16,
+        18
+      ],
+      "now": "广西柳州",
+      "desc": "1938年12月5日校刊报道，首批图书仪器已抵柳州。因此“师生10月底到宜山”不意味着设备同期全部抵达。",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "yishan",
+      "name": "宜山",
+      "xy": [
+        108.65,
+        24.49
+      ],
+      "type": "main",
+      "label": [
+        -27,
+        30
+      ],
+      "now": "广西河池宜州 · 庆远一带",
+      "desc": "1938年秋至1939年底、1940年初的驻校地。历史县名宜山，今属河池宜州。师生在空袭与疾病中坚持教学。",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "guiyang",
+      "name": "贵阳",
+      "xy": [
+        106.71,
+        26.58
+      ],
+      "type": "transit",
+      "label": [
+        -48,
+        0
+      ],
+      "now": "贵州贵阳",
+      "desc": "迁黔通道与筹备活动的节点，须与南面的青岩新生办学地分别理解。",
+      "sources": [
+        "S5"
+      ]
+    },
+    {
+      "id": "qingyan",
+      "name": "青岩",
+      "xy": [
+        106.68,
+        26.33
+      ],
+      "type": "branch",
+      "label": [
+        -8,
+        32
+      ],
+      "now": "贵州贵阳花溪 · 青岩",
+      "desc": "1940年一年级及先修班的过渡办学地，年末迁往永兴。",
+      "sources": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "id": "zunyi",
+      "name": "遵义",
+      "xy": [
+        106.92,
+        27.69
+      ],
+      "type": "main",
+      "label": [
+        -62,
+        -13
+      ],
+      "now": "贵州遵义 · 江公祠、子弹库等",
+      "desc": "校本部及文学院、工学院、师范学院文科系等留驻遵义。不是全校后来都搬到了湄潭。",
+      "sources": [
+        "S5",
+        "S7"
+      ]
+    },
+    {
+      "id": "meitan",
+      "name": "湄潭",
+      "xy": [
+        107.465,
+        27.75
+      ],
+      "type": "main",
+      "label": [
+        37,
+        18
+      ],
+      "now": "贵州遵义湄潭 · 文庙及城内校舍",
+      "desc": "1940年农学院先迁入，理学院及师范学院理科系等随后安置。与遵义、永兴共同形成黔北办学格局。",
+      "sources": [
+        "S5",
+        "S7"
+      ]
+    },
+    {
+      "id": "yongxing",
+      "name": "永兴",
+      "xy": [
+        107.5,
+        27.96
+      ],
+      "type": "branch",
+      "label": [
+        24,
+        -36
+      ],
+      "now": "贵州湄潭 · 永兴镇",
+      "desc": "1940年末一年级及先修班从青岩迁来，逐步成为新生办学地。点位为永兴镇近似位置。",
+      "sources": [
+        "S1",
+        "S5",
+        "S7"
+      ]
+    },
+    {
+      "id": "longquan",
+      "name": "龙泉",
+      "xy": [
+        119.1,
+        28.01
+      ],
+      "type": "branch",
+      "label": [
+        22,
+        -9
+      ],
+      "now": "浙江龙泉 · 坊下（芳野）曾家大屋一带",
+      "desc": "1939年设立的独立分校，便利东南地区学生就近入学。地理点位为龙泉区域近似位置，非曾家大屋建筑测绘坐标。",
+      "sources": [
+        "S6"
+      ]
+    },
+    {
+      "id": "songxi",
+      "name": "松溪",
+      "xy": [
+        118.78,
+        27.53
+      ],
+      "type": "branch",
+      "label": [
+        24,
+        25
+      ],
+      "now": "福建松溪 · 大布村疏散区",
+      "desc": "1942年浙西南战局紧张，龙泉分校暂撤福建松溪大布村，10月后陆续回龙泉。地图定位为松溪区域，未核定大布村精确遗址坐标。",
+      "sources": [
+        "S6"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "origin",
+      "date": "1937年秋",
+      "place": "hangzhou",
+      "chapter": 0,
+      "kind": "main",
+      "title": "战火迫近，学校开始疏散",
+      "text": "抗战全面爆发后，杭州的办学秩序受到威胁。竺可桢主持分批迁校，图书、仪器与教学一起向内地转移。",
+      "note": "先有新生疏散，再有本部迁移；“1937年9月”与“11月11日”对应不同人群和阶段。",
+      "sources": [
+        "S1",
+        "S2",
+        "S9"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1937-09-01",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "tianmu",
+      "date": "1937年9月21日起",
+      "place": "tianmu",
+      "chapter": 0,
+      "kind": "branch",
+      "title": "一年级走进西天目山",
+      "text": "一年级新生先赴禅源寺办学。师生近距离共同生活，导师制在这里得到推行。",
+      "note": "这一步主要是新生的疏散，不表示杭州本部此时已全体离杭。",
+      "sources": [
+        "S1"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1937-09-21",
+      "coordinatePrecision": "近似区域点",
+      "branch": "分校或疏散支线"
+    },
+    {
+      "id": "jiande",
+      "date": "1937年11月11日起",
+      "place": "jiande",
+      "chapter": 0,
+      "kind": "main",
+      "title": "本部迁往建德梅城",
+      "text": "杭州本部师生分批溯钱塘江、富春江而上，到建德暂驻；西天目山新生也在11月下旬陆续汇合。",
+      "note": "本图用梅城而非今天建德市中心定位；连线未复原当年的航道。",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1937-11-11",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "ganzhe",
+      "date": "1937年12月25日起",
+      "place": "jiande",
+      "chapter": 1,
+      "kind": "main",
+      "title": "离开建德，分批向江西转移",
+      "text": "杭州沦陷后，师生继续赴赣。兰溪、金华、衢州、常山、玉山、樟树构成史料中出现的转运地点。",
+      "note": "部分批次因车辆被扣等原因改道。图上按地理顺序连接节点，不能用作每个人的逐日轨迹。",
+      "sources": [
+        "S1"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1937-12-25",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "jian",
+      "date": "1938年1月20日前后",
+      "place": "jian",
+      "chapter": 1,
+      "kind": "main",
+      "title": "抵达吉安，短暂续课",
+      "text": "赴赣师生先后到达吉安，在当地继续课程、复习和考试。战乱中的教学被一站站接续。",
+      "note": "以1月20日前后表示抵达阶段，避免把单批次日期写成全员同日到齐。",
+      "sources": [
+        "S1"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1938-01-20",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "taihe",
+      "date": "1938年2月18日起",
+      "place": "taihe",
+      "chapter": 1,
+      "kind": "main",
+      "title": "南迁泰和，在上田村办学",
+      "text": "学校由吉安继续向南，借泰和上田村书院等房舍上课。马一浮应邀开设讲座，师生维持教学与学术交流。",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1938-02-18",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "graduate",
+      "date": "1938年6月26日",
+      "place": "taihe",
+      "chapter": 1,
+      "kind": "learning",
+      "title": "迁徙路上，仍有毕业典礼",
+      "text": "第十一届毕业生在泰和萧氏祠堂举行毕业典礼。学校在流离中继续履行培养学生的责任。",
+      "sources": [
+        "S1"
+      ],
+      "datePrecision": "日",
+      "orderKey": "1938-06-26",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "guangxi",
+      "date": "1938年8月13日起",
+      "place": "taihe",
+      "chapter": 2,
+      "kind": "main",
+      "title": "再启程，师生与物资分路入桂",
+      "text": "赣北战事加剧，学校分批向宜山迁移。部分师生经衡阳西行，大批图书仪器则另取赣粤水运通道。",
+      "note": "两线表示不同人群、运输批次，时间跨度不同；“水运”也包含转运环节。",
+      "sources": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1938-08-13",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "cargo",
+      "date": "1938年8月26日起",
+      "place": "ganzhou",
+      "chapter": 2,
+      "kind": "transit",
+      "title": "书箱走另一条路",
+      "text": "首批图书仪器从泰和南运，经赣州、南雄、曲江、三水、梧州。12月初校刊仍报告其运输进展。",
+      "note": "校刊正文记有部分批次折回，故图中运输线只示已记载的第一批节点，不代表所有物资顺利同时到达。",
+      "sources": [
+        "S4"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1938-08-26",
+      "coordinatePrecision": "近似区域点",
+      "branch": "图书仪器运输"
+    },
+    {
+      "id": "yishan",
+      "date": "1938年10月下旬",
+      "place": "yishan",
+      "chapter": 2,
+      "kind": "main",
+      "title": "辗转抵达宜山",
+      "text": "师生陆续在广西宜山安顿，校园与草棚校舍成为新的课堂。物资运输仍在继续，人员与设备并非同时到齐。",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1938-10-25",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "qiushi",
+      "date": "1938年11月1日",
+      "place": "yishan",
+      "chapter": 2,
+      "kind": "learning",
+      "title": "在困境中重申“求是”",
+      "text": "竺可桢在宜山开学典礼的演讲中，倡议以“求是”作为校训，勉励师生面对艰难继续治学。",
+      "note": "校歌歌词在泰和时期已开始形成，不能把词曲创作全过程简单压在同一天。",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "datePrecision": "日",
+      "orderKey": "1938-11-01",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "cargo-liuzhou",
+      "date": "1938年12月5日见报",
+      "place": "liuzhou",
+      "chapter": 2,
+      "kind": "transit",
+      "title": "运输近讯：第一批已到柳州",
+      "text": "当时校刊报道，南下经粤转桂的第一批图书仪器已抵柳州。设备抢运是一条持续较久的独立时间线。",
+      "note": "这是报道时已知的到达状态，不等于12月5日当天才抵达，也不能推断此批已全部运到宜山。",
+      "sources": [
+        "S4"
+      ],
+      "datePrecision": "年或范围",
+      "orderKey": "1938-12-05",
+      "coordinatePrecision": "近似区域点",
+      "branch": "图书仪器运输"
+    },
+    {
+      "id": "bomb",
+      "date": "1939年2月5日",
+      "place": "yishan",
+      "chapter": 2,
+      "kind": "main",
+      "title": "宜山校园遭空袭",
+      "text": "日机轰炸毁坏校舍。加上疾病与局势变化，迁往更安全地区的筹备更加迫切。",
+      "sources": [
+        "S2",
+        "S5"
+      ],
+      "datePrecision": "日",
+      "orderKey": "1939-02-05",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "longquan-plan",
+      "date": "1939年3月2日",
+      "place": "longquan",
+      "chapter": 3,
+      "kind": "branch",
+      "title": "为东南学生筹建分校",
+      "text": "筹备人员在龙泉坊下选定曾姓大屋。分校服务交通、经济条件限制下难赴西南求学的青年。",
+      "note": "这是独立办学支线；不表示西迁本部全校从宜山迁回龙泉。",
+      "sources": [
+        "S6"
+      ],
+      "datePrecision": "日",
+      "orderKey": "1939-03-02",
+      "coordinatePrecision": "近似区域点",
+      "branch": "分校或疏散支线"
+    },
+    {
+      "id": "longquan-open",
+      "date": "1939年10月",
+      "place": "longquan",
+      "chapter": 3,
+      "kind": "branch",
+      "title": "龙泉分校开学",
+      "text": "10月8日举行开学典礼，11日正式开课。浙大在西南迁徙的同时，于东南保留新的教育据点。",
+      "sources": [
+        "S6"
+      ],
+      "datePrecision": "月",
+      "orderKey": "1939-10-08",
+      "coordinatePrecision": "近似区域点",
+      "branch": "分校或疏散支线"
+    },
+    {
+      "id": "guizhou",
+      "date": "1939年12月起",
+      "place": "yishan",
+      "chapter": 3,
+      "kind": "main",
+      "title": "由桂入黔，继续分批迁移",
+      "text": "南宁失陷后学校加快迁黔，首批教职员工12月6日离开宜山。贵阳、青岩与遵义分别承接不同批次。",
+      "note": "宜山—贵阳连线仅概括方向，未把物资、人群的多条转运路线拼成单一精确道路。",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1939-12-06",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "qingyan",
+      "date": "1940年2月9日",
+      "place": "qingyan",
+      "chapter": 3,
+      "kind": "branch",
+      "title": "新生与先修班在青岩复课",
+      "text": "一年级及先修班暂在贵阳南面的青岩办学，等候后续安置。",
+      "note": "此日采用中国科学家博物馆及湄潭大事记口径；个别报道记2月8日，未据此断言所有班级同日开课。",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "datePrecision": "日",
+      "orderKey": "1940-02-09",
+      "coordinatePrecision": "近似区域点",
+      "branch": "分校或疏散支线"
+    },
+    {
+      "id": "zunyi",
+      "date": "1940年2月22日",
+      "place": "zunyi",
+      "chapter": 3,
+      "kind": "main",
+      "title": "遵义复课，校本部安定下来",
+      "text": "高年级陆续抵达遵义并复课。学校在2月初已经于江公祠办公；文、工等院系此后留在遵义。",
+      "sources": [
+        "S1",
+        "S5",
+        "S7"
+      ],
+      "datePrecision": "日",
+      "orderKey": "1940-02-22",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "meitan",
+      "date": "1940年5—6月",
+      "place": "meitan",
+      "chapter": 3,
+      "kind": "main",
+      "title": "农学院先到湄潭",
+      "text": "首批学生5月先行到湄潭，农学院6月分批迁入，6月10日开始上课。校舍与公路条件使不同院系分期安置。",
+      "note": "后来理学院、师范学院理科系等相继迁入。遵义始终保留校本部与相应院系。",
+      "sources": [
+        "S5",
+        "S7"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1940-06-10",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "yongxing",
+      "date": "1940年12月",
+      "place": "yongxing",
+      "chapter": 3,
+      "kind": "branch",
+      "title": "青岩师生迁永兴，形成黔北格局",
+      "text": "一年级与先修班从青岩转到永兴。遵义、湄潭、永兴共同支撑接下来的战时办学。",
+      "note": "具体迁入时间有“12月中旬”和“12月底”两种记录，本图保留到月份，不武断统一成某一天。",
+      "sources": [
+        "S1",
+        "S5",
+        "S7"
+      ],
+      "datePrecision": "月",
+      "orderKey": "1940-12-15",
+      "coordinatePrecision": "近似区域点",
+      "branch": "分校或疏散支线"
+    },
+    {
+      "id": "research",
+      "date": "1942年",
+      "place": "meitan",
+      "chapter": 4,
+      "kind": "learning",
+      "title": "迁徙之后，学术仍然生长",
+      "text": "大学在黔北继续办学与研究。1942年研究院成立，增设生物学部和农业经济学部；战时条件没有使研究中断。",
+      "note": "时间定位到年份；地图聚焦湄潭不意味着所有研究机构均在同一院落。",
+      "sources": [
+        "S8",
+        "S3"
+      ],
+      "datePrecision": "年或范围",
+      "orderKey": "1942-01-01",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "songxi",
+      "date": "1942年7月起",
+      "place": "songxi",
+      "chapter": 4,
+      "kind": "branch",
+      "title": "龙泉分校暂撤福建松溪",
+      "text": "浙西南战局紧张，分校人员与物资陆续转移，在松溪大布村落脚。运输与徒步转移十分艰难。",
+      "note": "这条撤退支线发生在本部已安定于黔北之后；松溪点为区域示意，尚未核定大布村精确遗址。",
+      "sources": [
+        "S6"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1942-07-01",
+      "coordinatePrecision": "近似区域点",
+      "branch": "分校或疏散支线"
+    },
+    {
+      "id": "songxi-return",
+      "date": "1942年10月以后",
+      "place": "longquan",
+      "chapter": 4,
+      "kind": "branch",
+      "title": "从松溪分批返回龙泉",
+      "text": "浙江战局稍缓后，师生分批回到坊下，延续龙泉分校教学。",
+      "note": "不把“10月以后分批返回”简化为全校某一天完成返迁。",
+      "sources": [
+        "S6"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1942-10-01",
+      "coordinatePrecision": "近似区域点",
+      "branch": "分校或疏散支线"
+    },
+    {
+      "id": "needham",
+      "date": "1944年",
+      "place": "meitan",
+      "chapter": 4,
+      "kind": "learning",
+      "title": "黔北的大学与国际科学界相遇",
+      "text": "李约瑟访问浙大，关注战时科研与科学交流。黔北时期形成的学术工作，逐渐获得外界重视。",
+      "note": "本节点表现访问与交流的年度背景，不将所有行程限定在单日或单一校区。",
+      "sources": [
+        "S7",
+        "S3"
+      ],
+      "datePrecision": "年或范围",
+      "orderKey": "1944-10-01",
+      "coordinatePrecision": "近似区域点",
+      "branch": "校本部与院系"
+    },
+    {
+      "id": "victory",
+      "date": "1945年8月",
+      "place": "zunyi",
+      "chapter": 5,
+      "kind": "return",
+      "title": "抗战胜利，筹备复员",
+      "text": "抗战胜利后，分散各地的浙大师生开始筹备接收杭州校舍与返迁。教学、设备和人员的复员分阶段推进。",
+      "sources": [
+        "S6",
+        "S8"
+      ],
+      "datePrecision": "月",
+      "orderKey": "1945-08-15",
+      "coordinatePrecision": "近似区域点",
+      "branch": "战后复员"
+    },
+    {
+      "id": "longquan-return",
+      "date": "1945年秋冬",
+      "place": "hangzhou",
+      "chapter": 5,
+      "kind": "return",
+      "title": "龙泉分校先行返杭",
+      "text": "龙泉分校组织分批复员，师生陆续返回杭州。分校办学史将离开龙泉的终点记到1945年12月。",
+      "note": "通史常概括为10月启程、11月杭州复课；这里用“秋冬”兼容分批启程、复课与最终撤离的不同口径。",
+      "sources": [
+        "S6",
+        "S8"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1945-11-01",
+      "coordinatePrecision": "近似区域点",
+      "branch": "战后复员"
+    },
+    {
+      "id": "home",
+      "date": "1946年春夏—秋",
+      "place": "hangzhou",
+      "chapter": 5,
+      "kind": "return",
+      "title": "黔校复员，重归杭州",
+      "text": "遵义、湄潭、永兴的师生与教学设备陆续东返，至1946年秋完成全面复员。西迁与异地办学的历史在杭州接续。",
+      "note": "返杭连线仅表达去向，不表示沿原路逆行。本图未将个体返杭月份等同于全校复员完成日期。",
+      "sources": [
+        "S7",
+        "S8",
+        "S10"
+      ],
+      "datePrecision": "范围或分批",
+      "orderKey": "1946-09-01",
+      "coordinatePrecision": "近似区域点",
+      "branch": "战后复员"
+    }
+  ],
+  "routes": [
+    {
+      "id": "freshmen",
+      "name": "新生疏散",
+      "type": "branch",
+      "at": "tianmu",
+      "points": [
+        "hangzhou",
+        "tianmu"
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "main-jiande",
+      "name": "本部迁建德",
+      "type": "main",
+      "at": "jiande",
+      "points": [
+        "hangzhou",
+        "jiande"
+      ],
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "freshmen-jiande",
+      "name": "新生汇入建德",
+      "type": "branch",
+      "at": "ganzhe",
+      "points": [
+        "tianmu",
+        "jiande"
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "jiangxi",
+      "name": "赴赣节点示意",
+      "type": "main",
+      "at": "ganzhe",
+      "points": [
+        "jiande",
+        "lanxi",
+        "jinhua",
+        "quzhou",
+        "changshan",
+        "yushan",
+        "zhangshu",
+        "jian"
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "taihe",
+      "name": "吉安至泰和",
+      "type": "main",
+      "at": "taihe",
+      "points": [
+        "jian",
+        "taihe"
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "via-hengyang",
+      "name": "部分师生经衡阳入桂",
+      "type": "main",
+      "at": "guangxi",
+      "points": [
+        "taihe",
+        "hengyang",
+        "yishan"
+      ],
+      "sources": [
+        "S3"
+      ]
+    },
+    {
+      "id": "cargo",
+      "name": "首批图书仪器经粤至柳州",
+      "type": "cargo",
+      "at": "cargo",
+      "points": [
+        "taihe",
+        "ganzhou",
+        "nanxiong",
+        "qujiang",
+        "sanshui",
+        "wuzhou",
+        "liuzhou"
+      ],
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "guizhou",
+      "name": "入黔方向",
+      "type": "main",
+      "at": "guizhou",
+      "points": [
+        "yishan",
+        "guiyang",
+        "zunyi"
+      ],
+      "sources": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "id": "qingyan",
+      "name": "青岩过渡办学",
+      "type": "branch",
+      "at": "qingyan",
+      "points": [
+        "guiyang",
+        "qingyan"
+      ],
+      "sources": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "id": "meitan",
+      "name": "分期迁往湄潭",
+      "type": "main",
+      "at": "meitan",
+      "points": [
+        "zunyi",
+        "meitan"
+      ],
+      "sources": [
+        "S5"
+      ]
+    },
+    {
+      "id": "yongxing",
+      "name": "青岩至永兴",
+      "type": "branch",
+      "at": "yongxing",
+      "points": [
+        "qingyan",
+        "yongxing"
+      ],
+      "sources": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "id": "qianbei",
+      "name": "黔北办学联系",
+      "type": "branch",
+      "at": "yongxing",
+      "points": [
+        "meitan",
+        "yongxing"
+      ],
+      "sources": [
+        "S7"
+      ]
+    },
+    {
+      "id": "songxi",
+      "name": "龙泉暂撤松溪",
+      "type": "branch",
+      "at": "songxi",
+      "points": [
+        "longquan",
+        "songxi"
+      ],
+      "sources": [
+        "S6"
+      ]
+    },
+    {
+      "id": "songxi-return",
+      "name": "松溪返回龙泉",
+      "type": "branch",
+      "at": "songxi-return",
+      "points": [
+        "songxi",
+        "longquan"
+      ],
+      "sources": [
+        "S6"
+      ]
+    },
+    {
+      "id": "lq-return",
+      "name": "龙泉分校返杭去向",
+      "type": "return",
+      "at": "longquan-return",
+      "points": [
+        "longquan",
+        "hangzhou"
+      ],
+      "sources": [
+        "S6"
+      ]
+    },
+    {
+      "id": "zunyi-return",
+      "name": "黔校返杭去向",
+      "type": "return",
+      "at": "home",
+      "points": [
+        "zunyi",
+        "hangzhou"
+      ],
+      "sources": [
+        "S7",
+        "S8"
+      ]
+    }
+  ],
+  "chapters": [
+    "浙西疏散",
+    "赴赣续课",
+    "辗转入桂",
+    "迁黔与分校",
+    "弦歌不辍",
+    "胜利复员"
+  ],
+  "meta": {
+    "title": "弦歌西行",
+    "period": "1937—1946",
+    "researched": "2026-11-09",
+    "scope": "主要迁移、分校及阶段节点，非全部人员、物资逐日行程",
+    "coordinates": "WGS84近似城市、镇或遗址区域定位，未作为建筑测绘坐标",
+    "route": "根据史料地点连接的方向示意，不作为历史道路、铁路、河道或里程测量依据",
+    "basemap": "阿里云 DataV 现代省级边界，局部裁切，仅辅助辨位；不代表1937—1946年行政区划",
+    "basemapUrl": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json",
+    "orderKeyWarning": "orderKey仅用于排序。没有精确到日的事件使用占位日期，展示史实请读取date和datePrecision，不可将orderKey当作抵达或出发日。"
+  }
+}
