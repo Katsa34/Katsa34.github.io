@@ -160,6 +160,27 @@ dialog{color:var(--ink);background:var(--page);border:1px solid var(--line);bord
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.budget-fill,.theme-toggle{transition:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
 @media print{:root,:root[data-theme="light"]{--page:#fff;--ink:#151614;--surface:#f4eed8;--muted:#494b43;--line:#c6bfaa;--control-line:#7c7869;--accent-surface:#e1dbc5;--soft:#e6dfc9;--art-line:#b0a88c;--diagram-earth:#d8d3bb;--diagram-cell:#eee9d4;--diagram-stroke:#7c7869;--diagram-roof:#817b60;--diagram-green:#a4a386}.theme-toggle,.site-header,.project-context,.hero-actions,.tech-tabs,.archive-toolbar,.tech-foot-actions{display:none!important}.container{width:100%}.section{padding-block:1.5rem;break-inside:avoid}.hero{padding-top:0}.hero h1{font-size:2.25rem}.hero-image-button img{height:15rem}.hero-visual{break-inside:avoid}.technology{print-color-adjust:exact}.technology-body{grid-template-columns:1fr}.archive-list{display:block}.archive-item{break-inside:avoid}.review-box{break-inside:auto}.site-footer{padding-bottom:1.5rem}a[href^="http"]{text-decoration:underline}dialog{display:none!important}}
 
+
+#gallery{background:var(--surface)}
+.river-view{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(15rem,1fr);gap:clamp(1.25rem,3vw,3rem);align-items:center}
+.river-open{position:relative;display:block;cursor:zoom-in}
+.river-open img,.river-strip img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.75rem}
+.river-open span{position:absolute;right:.75rem;bottom:.75rem;padding:.15rem .7rem;background:#111b;color:white;border-radius:2rem;font-size:.82rem}
+.river-copy h3{font-size:clamp(1.45rem,2.6vw,2.2rem);margin:.8rem 0}
+.river-copy p{font-size:1rem;min-height:6em}
+.river-count{font: .86rem monospace;letter-spacing:.14em;color:var(--muted)}
+.river-tools{display:flex;gap:.65rem;align-items:center;margin-top:1.4rem}
+.river-tools button,.river-pop button{height:44px;width:44px;border:1px solid var(--control-line);background:var(--page);border-radius:50%;font-size:1.3rem;line-height:1}
+.river-tools button:hover,.river-pop button:hover{background:var(--soft)}
+.river-strip{display:grid;grid-template-columns:repeat(8,1fr);gap:.8rem;margin-top:1.5rem}
+.river-strip a{display:block;border-radius:.4rem;overflow:hidden}
+.river-strip img{border-radius:0}
+.river-strip a[aria-current],.river-strip a:hover{outline:2px solid var(--ink);outline-offset:3px}
+.river-pop{width:min(1280px,95vw);max-width:95vw;max-height:96dvh}
+.river-pop img{display:block;width:100%;max-height:calc(96dvh - 5rem);object-fit:contain}
+.river-pop .dialog-head{padding:.65rem 1rem;gap:.6rem}
+.river-pop h2{flex:1;font-size:1.1rem}
+@media(max-width:50rem){.river-view{grid-template-columns:1fr}.river-copy{position:relative}.river-tools{position:absolute;right:0;top:0;margin:0}.river-copy p{min-height:0}.river-strip{grid-template-columns:repeat(4,1fr)}.river-pop .dialog-head{padding:.5rem}.river-copy h3{margin:.45rem 0}}
 </style>
 </head>
 <body id="top">
@@ -175,7 +196,7 @@ dialog{color:var(--ink);background:var(--page);border:1px solid var(--line);bord
   <a class="brand" href="/" aria-label="Katsa34 首页"><span class="brand-symbol" aria-hidden="true">K</span><span class="brand-name" lang="en">Katsa34</span></a>
   <nav class="nav-links" aria-label="主导航"><a href="/">首页</a><a href="/#projects">项目</a><a href="/#about">关于</a></nav>
 </header>
-<div class="container project-context"><nav class="breadcrumb" aria-label="当前位置"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/#projects">公开项目</a><span aria-hidden="true">/</span><span aria-current="page">百万立方未来世界</span></nav><nav class="project-nav" aria-label="项目导航"><a href="#story">故事起点</a><a href="#place">聚落图景</a><a href="#energy">能源循环</a><a href="#technology">生活科技</a><a href="未橙 · 项目资料目录.html">项目档案</a></nav></div>
+<div class="container project-context"><nav class="breadcrumb" aria-label="当前位置"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/#projects">公开项目</a><span aria-hidden="true">/</span><span aria-current="page">百万立方未来世界</span></nav><nav class="project-nav" aria-label="项目导航"><a href="#story">故事起点</a><a href="#place">聚落图景</a><a href="#gallery">三维漫游</a><a href="#energy">能源循环</a><a href="#technology">生活科技</a><a href="未橙 · 项目资料目录.html">项目档案</a></nav></div>
 <main id="main" tabindex="-1">
   <section class="hero" aria-labelledby="hero-title">
     <div class="container">
@@ -256,6 +277,35 @@ dialog{color:var(--ink);background:var(--page);border:1px solid var(--line);bord
     </div>
   </section>
 
+
+  <section class="section" id="gallery" aria-labelledby="river-title">
+    <div class="container">
+      <div class="section-heading"><div><div class="eyebrow">未橙 / BLENDER · 组图</div><h2 id="river-title">风起叠水河</h2></div>
+        <p>沿着月洞桥走进北岸，穿过市集，去看看一碗云吞在哪里出餐。以下八帧取自未橙的三维漫游短片。</p>
+      </div>
+      <figure class="river-view">
+        <a class="river-open" href="assets/river/bridge.webp"><img loading="lazy" width="1280" height="720" src="assets/river/bridge.webp" alt="水上月洞桥"><span>放大 ↗</span></a>
+        <figcaption class="river-copy">
+          <div aria-live="polite" aria-atomic="true"><div class="river-count">01 / 08</div><h3>水上月洞桥</h3><p>从南岸过河，桥拱在水面落下一道弧线。对岸的连廊沿着河堤展开。</p></div>
+          <div class="river-tools"><button aria-label="上一帧" data-step="-1">←</button><button aria-label="下一帧" data-step="1">→</button></div>
+        </figcaption>
+      </figure>
+      <div class="river-strip" role="group" aria-label="选择剧照">
+          <a href="assets/river/bridge.webp" data-note="从南岸过河，桥拱在水面落下一道弧线。对岸的连廊沿着河堤展开。" aria-label="第1帧，水上月洞桥"><img loading="lazy" width="1280" height="720" src="assets/river/bridge.webp" alt="水上月洞桥"></a>
+          <a href="assets/river/home.webp" data-note="从桥头转进住宅区，木格栅围住阳台。两栋楼之间，树冠几乎伸进了窗户。" aria-label="第2帧，蜂巢住宅"><img loading="lazy" width="1280" height="720" src="assets/river/home.webp" alt="蜂巢住宅"></a>
+          <a href="assets/river/market.webp" data-note="从上面看，青绿色的步道穿过圆形广场，把散在各处的摊位串了起来。" aria-label="第3帧，环形市集"><img loading="lazy" width="1280" height="720" src="assets/river/market.webp" alt="环形市集"></a>
+          <a href="assets/river/wonton.webp" data-note="走到取餐台前，视线刚好落在一排白瓷碗上。上方的木牌写着「清汤云吞」。" aria-label="第4帧，东翼云吞店"><img loading="lazy" width="1280" height="720" src="assets/river/wonton.webp" alt="东翼云吞店"></a>
+          <a href="assets/river/hall.webp" data-note="穿过喷泉广场，圆腹的鼎真酒楼就在眼前。青铜色的纹样沿着外墙绕了一圈。" aria-label="第5帧，鼎真酒楼"><img loading="lazy" width="1280" height="720" src="assets/river/hall.webp" alt="鼎真酒楼"></a>
+          <a href="assets/river/taste.webp" data-note="在见微馆，味觉也能画成地图。展板上的折线把几种味道连成一个多边形。" aria-label="第6帧，见微馆"><img loading="lazy" width="1280" height="720" src="assets/river/taste.webp" alt="见微馆"></a>
+          <a href="assets/river/baths.webp" data-note="池边的木架上叠着浴巾。隔着一整面落地窗，还能看到外面的树和屋顶。" aria-label="第7帧，北岸汤泉"><img loading="lazy" width="1280" height="720" src="assets/river/baths.webp" alt="北岸汤泉"></a>
+          <a href="assets/river/farm.webp" data-note="回到河的另一边，番茄顺着吊绳向上长。阳光穿过屋架，落在两排植株之间。" aria-label="第8帧，南岸温室"><img loading="lazy" width="1280" height="720" src="assets/river/farm.webp" alt="南岸温室"></a>
+      </div>
+    </div>
+    <dialog class="river-pop" aria-labelledby="river-name">
+      <div class="dialog-head"><h2 id="river-name" aria-live="polite">水上月洞桥</h2><button aria-label="上一帧" data-step="-1">←</button><button aria-label="下一帧" data-step="1">→</button><button aria-label="关闭剧照" data-close-dialog>×</button></div>
+      <img alt="水上月洞桥" width="1280" height="720">
+    </dialog>
+  </section>
   <section class="section energy" id="energy" aria-labelledby="energy-title">
     <div class="container">
       <div class="section-heading"><div><div class="eyebrow">03 / ENERGY & CIRCULATION</div><h2 id="energy-title">两千人的能量账，<br>从一束光、一口井开始。</h2></div><p class="energy-lead">地热与光伏提供主要电力，生物质作补充。电、可交付热与自然资源通量分别列账；下面的数字均为小组文稿中的设计值。</p></div>
@@ -409,5 +459,52 @@ const innovations=[
       });
     })();
   </script>
+
+<script>
+(() => {
+  const gallery = document.querySelector('#gallery');
+  const links = [...gallery.querySelectorAll('.river-strip a')];
+  const preview = gallery.querySelector('.river-open');
+  const dialog = gallery.querySelector('dialog');
+  let current = 0;
+  function select(i) {
+    current = (i + links.length) % links.length;
+    const link = links[current], name = link.querySelector('img').alt;
+    links.forEach(a => a.removeAttribute('aria-current'));
+    link.setAttribute('aria-current','true');
+    preview.href = link.href;
+    const img = preview.querySelector('img');
+    img.src = link.href;
+    img.alt = name;
+    gallery.querySelector('.river-count').textContent = String(current+1).padStart(2,'0') + ' / 08';
+    gallery.querySelector('h3').textContent = name;
+    gallery.querySelector('.river-copy p').textContent = link.dataset.note;
+    if (dialog.open) {
+      dialog.querySelector('h2').textContent = name;
+      dialog.querySelector('img').src = link.href;
+      dialog.querySelector('img').alt = name;
+    }
+  }
+  links.forEach((a,i) => a.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    select(i);
+  }));
+  preview.addEventListener('click', e => {
+    if (!dialog.showModal || e.ctrlKey || e.metaKey) return;
+    e.preventDefault();
+    dialog.showModal();
+    select(current);
+  });
+  gallery.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => select(current + Number(b.dataset.step))));
+  gallery.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    e.preventDefault();
+    select(current + (e.key === 'ArrowRight' ? 1 : -1));
+    if (links.includes(e.target)) links[current].focus();
+  });
+  links[0].setAttribute('aria-current','true');
+})();
+</script>
 </body>
 </html>
